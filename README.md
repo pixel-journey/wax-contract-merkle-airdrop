@@ -4,6 +4,8 @@ An educational WAX / Antelope C++17 smart contract demonstrating RAM-efficient M
 
 - **Status**: Educational example — **not deployed on WAX mainnet and not audited**.
 
+Three leaves: the proof of the last one starts with that leaf. Bit 63 of a claim mask is `2^63`, past a positive int64. [ODD-LEAF.md](ODD-LEAF.md).
+
 ## Why Merkle Airdrops Matter on WAX
 
 On Antelope / WAX, storing a 10,000-account whitelist directly in a multi-index table consumes roughly **1.3–1.8 MB of RAM** upfront (paid by the deployer).
